@@ -10,11 +10,7 @@
 
 ### Distopia (https://distopia.top)
 
-> 規制の緩いDiscord掲示板です。
->
-> あなたのDiscordサーバーにも良ければ導入しませんか？
->
-> 導入方法は[こちら](https://distopia.top/help/register)
+[Studio Distopia](https://github.com/studio-distopia)管轄に移行
 
 ### Verify.press (https://verify.press)
 
